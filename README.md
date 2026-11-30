@@ -1,11 +1,14 @@
-# Mehr Patni — selected work
+<a href="https://mehrpatni.com"><img src="assets/cover.png" alt="The work: content, community and AI systems" width="100%"></a>
 
-One-page portfolio. Live: https://mehrpatni9-lgtm.github.io/work/
+**The website behind [mehrpatni.com](https://mehrpatni.com).**
 
-Real previews pulled from live sources:
-- Instagram reels and carousels (embedded, with real view/like counts from the portfolio deck)
-- YouTube (Muslim Money Experts, The Healthy Ageing Podcast)
-- Google Drive PDF previews (Playbook, e-book, Asian Paints magazine)
-- Canva portfolio deck
+## Start here
 
-To edit: change index.html, commit, push. The link updates itself.
+- [AI systems](https://mehrpatni.com/#ai)
+- [Content and community](https://mehrpatni.com/#content)
+- [Marketing strategies](https://mehrpatni.com/#gtm)
+- [Social impact](https://mehrpatni.com/impact.html)
+
+Want to try something? [Open Promptly](https://mehrpatni.com/promptly/)
+
+Made by [Mehr Patni](https://mehrpatni.com).
